@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SimpleChat</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="message_hint">Message</string>
+    <string name="save_button">Save to Firestore</string>
+    <string name="status_default">Status</string>
+</resources>
